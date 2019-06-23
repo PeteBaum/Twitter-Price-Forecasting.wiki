@@ -21,3 +21,14 @@ _Inputs_
 * start_date (`as.Date("2000-01-01")`) 
 * end_date (`as.Date("2040-01-01")`)
 
+### process_raw_tweets:
+_Purpose_
+
+Loads all raw tweets that were caught by the scraper and standardizes them according to NLP standards. That means non-text elements are stripped, punctuation is removed, numbers are removed, all words are converted to lowercase, stopwords are removed, additional whitespaces are stripped and the words are stemmed.
+
+_Inputs_
+
+* path (`paste0(getwd(), "\\data\\tweets raw\\")`) --> the path of the raw tweets
+* start_date (`as.Date("2000-01-01")`) 
+* end_date (`as.Date("2040-01-01")`)
+* include_retweets (`false`) --> option that can be chosen to either include or exclude retweets
