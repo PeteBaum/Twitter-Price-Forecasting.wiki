@@ -1,0 +1,13 @@
+## Summary:
+This script scrapes Twitter for certain search terms and saves them as .RData files.
+
+## Libraries:
+* twitteR
+* dplyr
+
+## Functions:
+### get_tweets:
+_Purpose_
+The function makes API calls to the Twitter API and creates a data frame of the results. To ensure that all Tweets in a certain time frame are gathered a while loop is introduced that runs until the number of tweets returned by the API of the last call is smaller the number of tweets that was asked by the API. Additionally the API checks how many calls are still allowed to be made in the current 15 minute interval and if there are no calls left the function waits until the next interval starts before the API is called again.
+
+_Inputs_
