@@ -20,7 +20,7 @@ _csv files_
 1. search terms - a simple csv file containing the search terms that twitter is scraped for
 2. twitter api auth - contains the keys to the twitter api (empty for obvious reasons)
 
-_sample data_
+_sample data (needs to be downloaded [here](https://drive.google.com/open?id=1lgHMCTRyh3BGSUSFjcxQpoEaB-bB5_mb)) _
 1. example data (in tweets raw) - raw tweet data for about three months (about 6 million tweets) that was scraped in from march to may 2018
 2. example data raw (in price data raw) - half hourly DIJ data from the corresponding time span to the tweet data
 3. All other data that can be found in the folders was created by running the scripts with the example input data
