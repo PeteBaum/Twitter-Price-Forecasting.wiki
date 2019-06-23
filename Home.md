@@ -6,6 +6,7 @@ Scripts to scrape Twitter for certain search terms, transform them so they can b
 To run the scripts in these repo R has to be installed on the machine and all the required packages also need to be pre-installed (meaning the code does not check if they are installed or not). There are two additional requirements:
 1. Keras (tensorflow) needs to be installed to run the NN part of the scripts. This can easily be done by running the install_keras() function from the Keras package. 
 2. It is required that you have a key to the public Twitter API. A guide on how to do that can be found [here](https://developer.twitter.com/en/docs/tweets/search/quick-start/premium-30-day). 
+3. Sample data for the project can be downloaded [here](https://drive.google.com/open?id=1lgHMCTRyh3BGSUSFjcxQpoEaB-bB5_mb). 
 
 ## # **Content**
 The repo consists of three R-scripts, some csv-files that contain required data and some example data.
