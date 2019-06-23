@@ -5,7 +5,7 @@ This script scrapes Twitter for certain search terms and saves them as .RData fi
 * twitteR
 * dplyr
 
-## Fnctions:
+## Functions:
 ### get_tweets:
 _Purpose_
 
