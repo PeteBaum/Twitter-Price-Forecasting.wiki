@@ -48,8 +48,6 @@ The function takes the input parameters and creates a gradient boosting model fo
 _Inputs_
 
 * data_and_labels (`data_and_labels`) --> list of train, validation and test data including labels
-* tweets_per_obs (`100`) --> same as in Data Processing, also needs to be the same number (!)
-* word_count (`100`) --> same as in Data Processing, also needs to be the same number (!)
 * layers (`c(1,2,3)`) --> vector with layer settings
 * subsample (`c(0.2, 0.5, 0.7)`) --> vector with dropout settings for variables
 * row_subsample (`c(0.2, 0.5, 0.7)`) --> vector with dropout settings for observations
