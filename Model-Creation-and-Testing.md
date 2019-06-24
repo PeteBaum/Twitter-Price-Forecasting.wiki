@@ -39,3 +39,19 @@ _Inputs_
 * nodes_per_layer (`c(16, 32, 64)`) --> vector with number of nodes per layer settings
 * epochs(`200`) --> epochs for every model run
 * batch_size (`100`) --> batch size for every model run
+
+### gbm_gridsearch:
+_Purpose_
+
+The function takes the input parameters and creates a gradient boosting model for every given parameter combination. The result of the function is a ranking of the performance of the gbm for the different parameters. 
+
+_Inputs_
+
+* data_and_labels (`data_and_labels`) --> list of train, validation and test data including labels
+* tweets_per_obs (`100`) --> same as in Data Processing, also needs to be the same number (!)
+* word_count (`100`) --> same as in Data Processing, also needs to be the same number (!)
+* layers (`c(1,2,3)`) --> vector with layer settings
+* subsample (`c(0.2, 0.5, 0.7)`) --> vector with dropout settings for variables
+* row_subsample (`c(0.2, 0.5, 0.7)`) --> vector with dropout settings for observations
+* learning_rate (`c(0.1, 0.01, 0.001)`) --> vector with learning rate settings
+* depth (`c(8, 10, 12)`) --> size of every tree that gets created
